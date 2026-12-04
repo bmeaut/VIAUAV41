@@ -42,8 +42,8 @@ Attendance is strongly encouraged but not mandatory. See also the [written mater
     - Submissions will be taken on Moodle.
     - Specification has to be handed in by the **1st of November** (Sunday of week 8), end of day.
         - **Note that not handing one in by the deadline results in failing the course, as the homework assignment is a required part.**
-    - Final hand-in of the homework by the **4th of December** (the Friday of week 13), end of day.
-    - _Homework can be handed it with a late fee up until a week late, the 11th of December, until the end of the day._
+    - Final hand-in of the homework by the **11th of December** (the Friday of week 14), end of day.
+    - _Homework can be handed it with a late fee up until a week late, the 18th of December, until the end of the day._
     - Starter projects for getting started, depending on the type of application you choose:
       - Pure Kotlin Gradle project, for command line apps
         - [Configured with JDK 21](/projects/starters/kotlin-gradle-starter-jdk21) (recommended)
